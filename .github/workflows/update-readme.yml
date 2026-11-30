@@ -13,9 +13,9 @@ jobs:
     name: Update Stats
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v4
         with:
-          fetch-depth: 2
+          fetch-depth: 0
       - uses: mahyarmirrashed/action-github-readme-stats@main # v1.0 and other tags exist, as well
         with:
           GITHUB_TOKEN: ${{ secrets.PAT }}
